@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a77522ad0903514784f8a3ded55c82a, type: 3}
+  m_Name: PlayerMoverConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Main.Player.PlayerMoverConfig
+  MoveSpeed: 5
+  JumpForce: 5
+  ForceMode: 0

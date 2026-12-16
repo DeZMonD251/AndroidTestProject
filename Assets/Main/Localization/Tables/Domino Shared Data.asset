@@ -1,0 +1,164 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Domino Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Domino
+  m_TableCollectionNameGuidString: 0998f9647f661134ebef9d037e7d8f3e
+  m_Entries:
+  - m_Id: 265007104
+    m_Key: title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727360
+    m_Key: settings.mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727361
+    m_Key: settings.target
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727362
+    m_Key: settings.bots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727363
+    m_Key: settings.level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727364
+    m_Key: mode.block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727365
+    m_Key: mode.bazaar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727366
+    m_Key: mode.fives
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727367
+    m_Key: level.easy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727368
+    m_Key: level.medium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727369
+    m_Key: level.hard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727370
+    m_Key: level.random
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727371
+    m_Key: player
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323727372
+    m_Key: player.bot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 327921664
+    m_Key: status.yours
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115968
+    m_Key: status.other
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115969
+    m_Key: toast.draw
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115970
+    m_Key: toast.pass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115971
+    m_Key: toast.score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115972
+    m_Key: toast.fish
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115973
+    m_Key: round.fish
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115974
+    m_Key: hud.info
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115975
+    m_Key: hud.score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115976
+    m_Key: hud.bazaar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115977
+    m_Key: round.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115978
+    m_Key: round.number
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115979
+    m_Key: round.out
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115980
+    m_Key: reveal.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115981
+    m_Key: reveal.starter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332115982
+    m_Key: result.winner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44256941813760
+    m_Key: round.continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44257025699840
+    m_Key: round.exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44257025699841
+    m_Key: bazaar.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44257025699842
+    m_Key: bazaar.close
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5256786355161137279
+  references:
+    version: 2
+    RefIds:
+    - rid: 5256786355161137279
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1797427100578

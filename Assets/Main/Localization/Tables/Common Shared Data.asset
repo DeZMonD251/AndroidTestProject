@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Common Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Common
+  m_TableCollectionNameGuidString: f7db3e573920bf84d825c06dc1487962
+  m_Entries:
+  - m_Id: 827043840
+    m_Key: hub.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 868986880
+    m_Key: game.domino
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181184
+    m_Key: shell.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181185
+    m_Key: menu.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181186
+    m_Key: menu.settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181187
+    m_Key: menu.back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181188
+    m_Key: settings.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181189
+    m_Key: settings.done
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181190
+    m_Key: sound.on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181191
+    m_Key: sound.off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181192
+    m_Key: pause.question
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181193
+    m_Key: pause.yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181194
+    m_Key: pause.no
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181195
+    m_Key: result.win
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181196
+    m_Key: result.lose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181197
+    m_Key: result.draw
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181198
+    m_Key: result.replay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 873181199
+    m_Key: result.menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44257713565696
+    m_Key: menu.continue
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5256786355161137278
+  references:
+    version: 2
+    RefIds:
+    - rid: 5256786355161137278
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1797427100369
